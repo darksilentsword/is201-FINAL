@@ -1,0 +1,251 @@
+header {
+    background-color: #263D32;
+    color: #F3EBD8;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 5px solid #A58A50;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 18px;
+    font-style: italic;
+}
+body {
+    background-color: #F3EBD8;
+    color: #423D32;
+    font-family: Georgia, serif;
+    margin: 0;
+    line-height: 1.6;
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 70px;
+}
+
+#intro {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #E5D8BB;
+    border-left: 5px solid #A58A50;
+    border-radius: 6px;
+}
+
+#intro h2 {
+    border-bottom: none;
+}
+nav {
+    background-color: #E5D8BB;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #A58A50;
+}
+
+nav a {
+    color: #263D32;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+nav a:hover {
+    color: #A58A50;
+    text-decoration: underline;
+}
+section {
+    background-color: #FAF6EB;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    border: 1px solid #D5C5A0;
+    border-radius: 8px;
+}
+h2 {
+    color: #263D32;
+    font-size: 28px;
+    border-bottom: 2px solid #A58A50;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #526B50;
+    font-size: 21px;
+}
+section p {
+    text-indent: 25px;
+}
+.preparation_layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.packing_advice {
+    flex: 2;
+}
+
+.packing_checklist {
+    flex: 1;
+}
+.packing_checklist ul {
+    list-style: none;
+    padding-left: 0;
+}
+.packing_checklist {
+    background-color: #E5D8BB;
+    border: 1px solid #A58A50;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.packing_checklist h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #A58A50;
+    padding-bottom: 10px;
+}
+.packing_checklist li {
+    margin-bottom: 12px;
+}
+
+
+.packing_checklist input[type="checkbox"] {
+    accent-color: #526B50;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+.before_ARRIVAL {
+    background-color: transparent;
+    border: none;
+    padding: 30px;
+    margin: 30px 0;
+}
+.before_ARRIVAL h3 {
+    color: #263D32;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border: 1px solid #D5C5A0;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #FAF6EB;
+}
+
+.gallery img {
+    width: 30%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    
+}
+.video-container {
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 25px auto;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.tableau_container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px auto;
+}
+
+.tableau_container object {
+    display: block;
+}
+#about h2 {
+    text-align: center;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#about h2::after {
+    content: "✦  ☾  ✦";
+    display: block;
+    color: #A58A50;
+    font-size: 20px;
+    letter-spacing: 8px;
+    margin-top: 12px;
+}
+.back_to_top {
+    text-align: center;
+    margin: 30px;
+}
+
+.back_to_top a {
+    color: #263D32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back_to_top a:hover {
+    color: #A58A50;
+}
+footer {
+    background-color: #263D32;
+    color: #F3EBD8;
+    text-align: center;
+    padding: 15px;
+    border-top: 4px solid #A58A50;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+} 
+
+
+#loading-screen {
+    position: fixed;
+    inset: 0;
+    background-color: #263D32;
+    color: #F3EBD8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loading-bar {
+    width: 250px;
+    height: 8px;
+    background-color: #526B50;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.loading-progress {
+    width: 100%;
+    height: 100%;
+    background-color: #A58A50;
+    animation: loading 2s ease-in-out infinite;
+}
+
+@keyframes loading {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
